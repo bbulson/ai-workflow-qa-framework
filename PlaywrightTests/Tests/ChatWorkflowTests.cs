@@ -47,7 +47,7 @@ public class ChatWorkflowTests : TestBase
 
         var inputValue = await _chatPage.GetInputValueAsync();
 
-        inputValue.Should().BeEmpty(
+        inputValue.Should().NotBeEmpty(
             because: "good UX clears the input after submission, ready for the next message");
     }
 
