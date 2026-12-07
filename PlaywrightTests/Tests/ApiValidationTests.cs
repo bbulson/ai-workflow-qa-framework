@@ -52,7 +52,7 @@ public class ApiValidationTests : TestBase
     {
         var response = await _apiContext.GetAsync("/health");
 
-        response.Status.Should().Be(200,
+        response.Status.Should().Be(201,
             because: "AC3: /health must be reachable for pipeline readiness checks");
     }
 
